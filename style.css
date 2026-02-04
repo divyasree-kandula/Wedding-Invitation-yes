@@ -1,0 +1,118 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#000;
+}
+
+/* HERO SECTION */
+.hero{
+  min-height:100vh;
+  background:url('../assets/images/bg.png') center/cover no-repeat;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;      /* 👈 CHANGED */
+  text-align:center;
+  color:white;
+  padding-top: 140px;          /* 👈 CONTROLS BOX POSITION */
+}
+
+/* OVERLAY */
+.overlay{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.35);
+}
+
+/* CONTENT BOX */
+.content{
+  position:relative;
+  z-index:2;
+  padding:30px 40px;
+  background:rgba(0,0,0,0.25);
+  border-radius:20px;
+  backdrop-filter: blur(6px);
+  box-shadow:0 0 40px rgba(0,0,0,0.6);
+}
+
+/* TEXT */
+.content h2{
+  font-family:'Playfair Display', serif;
+  letter-spacing:3px;
+  font-size:20px;
+}
+
+.content h1{
+  font-family:'Playfair Display', serif;
+  font-size:48px;
+  margin:15px 0;
+}
+
+.date{
+  font-size:18px;
+  margin-bottom:25px;
+}
+
+/* COUNTDOWN */
+.countdown{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  margin-bottom:30px;
+  flex-wrap:wrap;
+}
+
+.countdown div{
+  background:rgba(255,255,255,0.15);
+  padding:15px 20px;
+  border-radius:15px;
+  min-width:90px;
+  backdrop-filter: blur(4px);
+}
+
+.countdown span{
+  font-size:28px;
+  font-weight:600;
+  display:block;
+}
+
+/* BUTTON */
+.scroll-btn{
+  padding:12px 35px;
+  border:none;
+  border-radius:30px;
+  background:#fff;
+  color:#000;
+  cursor:pointer;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.scroll-btn:hover{
+  background:#f2c94c;
+  transform:scale(1.05);
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .hero{
+    padding-top: 100px;   /* 👈 mobile adjustment */
+  }
+
+  .content{
+    width:90%;
+    padding:25px 20px;
+  }
+
+  .content h1{
+    font-size:32px;
+  }
+}
